@@ -13,7 +13,7 @@ class bcurlaliaswithdashInfo
     {
         return array(
             'Name' => "<a href='https://github.com/brookinsconsulting/bcurlaliaswithdash'>BC Url Alias With Dash</a>",
-            'Version' => "0.1.1",
+            'Version' => "0.1.2",
             'Copyright' => "Copyright (C) 1999 - 2023 <a href='http://brookinsconsulting.com'>Brookins Consulting</a> and eZ Systems AS",
             'Author' => "Brookins Consulting",
             'License' => "GNU General Public License"

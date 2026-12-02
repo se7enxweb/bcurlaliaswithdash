@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/bcurlaliaswithdash",
     "description": "BC Url Alias With Dash is a simple eZ Publish Platform (Legacy) kernel override extension which overrides the default ezchartransform class to provide a simple feature it allows all content urls to be separated by a dash character rather than the default underscor character. Great for advanced developers!",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "eZ Publish", "eZ Publish Legacy", "eZ Publish Platform", "kernel override", "class", "ezchartransform", "extension", "urlalias", "override" ],
     "homepage": "https://github.com/se7enxweb/bcurlaliaswithdash",
     "license": "GPL-2.0-or-later",
@@ -27,9 +27,10 @@
     "minimum-stability": "dev",
     "require": {
         "php": ">=5.0.0",
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "bcurlaliaswithdash",
         "ezpublish-legacy-extension-name": "bcurlaliaswithdash"
     }
 }
