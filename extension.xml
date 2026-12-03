@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>BC Url Alias With Dash</name>
-        <version>0.1.2</version>
+        <version>0.1.3</version>
+        <status>approved</status>
         <copyright>Copyright (C) 1999 - 2023 Brookins Consulting and eZ Systems AS</copyright>
         <license>GNU General Public License</license>
         <info_url>https://github.com/brookinsconsulting/bcurlaliaswithdash</info_url>

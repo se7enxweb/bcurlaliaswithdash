@@ -170,3 +170,4 @@ Some problems are more common than others. The most common ones are listed in th
 
 If you have find any problems not handled by this document or the FAQ you can contact Brookins Consulting through the support system: [http://brookinsconsulting.com/contact](http://brookinsconsulting.com/contact)
 
+**Official status:** Officially Approved for Exponential 6.
